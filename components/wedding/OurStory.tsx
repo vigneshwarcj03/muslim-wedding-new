@@ -1,7 +1,9 @@
 "use client";
 
 import { motion, useScroll, useTransform } from "framer-motion";
+import Image from "next/image";
 import { useRef } from "react";
+
 import { containerVariants, itemVariants } from "@/lib/animations";
 
 export function OurStory() {
@@ -142,9 +144,11 @@ export function OurStory() {
                     variants={itemVariants}
                     className="bg-white/5 backdrop-blur-lg border border-white/10 rounded-xl p-3 md:p-4 shadow-xl hover:shadow-wedding-gold/20 transition-all duration-300"
                   >
-                    <img
+                    <Image
                       src={point.image}
                       alt={point.title}
+                      width={400}
+                      height={300}
                       className="w-full h-48 md:h-64 object-cover rounded-lg transition-transform duration-500 hover:scale-105"
                     />
                   </motion.div>
