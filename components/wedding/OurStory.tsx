@@ -21,7 +21,7 @@ export function OurStory() {
       year: "2020",
       title: "We Met",
       icon: "💫",
-      image: "/images/story1.png",
+      image: "/images/Story1.png",
       description:
         "It all started with a chance encounter at a family gathering. A smile, a conversation, and the beginning of something special.",
     },
@@ -29,7 +29,7 @@ export function OurStory() {
       year: "2021",
       title: "We Fell in Love",
       icon: "❤️",
-      image: "/images/story2.png",
+      image: "/images/Story2.png",
       description:
         "As days turned into months, we discovered our shared values, dreams, and the deep connection that would bind us together for life.",
     },
@@ -37,7 +37,7 @@ export function OurStory() {
       year: "2026",
       title: "He Asked",
       icon: "💍",
-      image: "/images/story3.png",
+      image: "/images/Story3.png",
       description:
         "With family blessings and a heart full of hope, Ahmed asked Fatima to be his wife.",
     },
@@ -45,7 +45,7 @@ export function OurStory() {
       year: "Today",
       title: 'We Say "I Do"',
       icon: "🕊️",
-      image: "/images/story4.png",
+      image: "/images/Story4.png",
       description:
         "Now we invite you to witness and celebrate this beautiful union.",
     },
