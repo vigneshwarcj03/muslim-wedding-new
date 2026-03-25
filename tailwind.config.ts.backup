@@ -1,0 +1,35 @@
+import type { Config } from 'tailwindcss'
+
+const config: Config = {
+  content: [
+    './app/**/*.{js,ts,jsx,tsx,mdx}',
+    './components/**/*.{js,ts,jsx,tsx,mdx}',
+    './contexts/**/*.{js,ts,jsx,tsx,mdx}',
+  ],
+  theme: {
+    extend: {
+      colors: {
+        'wedding-gold': '#FFD700',
+      'wedding-cream': '#FFF5E1',
+      'wedding-soft-gold': '#F5E6B3',
+      'wedding-maroon': '#800000',
+        'wedding-maroon': 'var(--wedding-maroon, #5B0A1E)',
+        'wedding-dark-wine': 'var(--wedding-dark-wine, #7A0F2A)',
+        'wedding-gold': 'var(--wedding-gold, #D4AF37)',
+        'wedding-soft-gold': 'var(--wedding-soft-gold, #E6C97A)',
+        'wedding-cream': 'var(--wedding-cream, #F7E9D7)',
+        'wedding-champagne': 'var(--wedding-champagne, #F1D6B8)',
+      },
+      fontFamily: {
+        sans: ['var(--font-sans)', 'system-ui', 'sans-serif'],
+        mono: ['var(--font-mono)', 'monospace'],
+        ephesis: ['var(--font-ephesis)', 'cursive'],
+          arabic: ['Cairo', 'sans-serif'],
+      english: ['Lora', 'serif'],
+      },
+    },
+  },
+  plugins: [],
+}
+
+export default config

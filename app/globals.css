@@ -1,0 +1,383 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Wedding Color Palette */
+  --wedding-maroon: #5b0a1e;
+  --wedding-dark-wine: #7a0f2a;
+  --wedding-gold: #d4af37;
+  --wedding-soft-gold: #e6c97a;
+  --wedding-cream: #f7e9d7;
+  --wedding-champagne: #f1d6b8;
+
+  --background: #f7e9d7;
+  --foreground: #4b0d1f;
+  --card: #f7e9d7;
+  --card-foreground: #4b0d1f;
+  --popover: #f7e9d7;
+  --popover-foreground: #4b0d1f;
+  --primary: #4b0d1f;
+  --primary-foreground: #f7e9d7;
+  --secondary: #d4af37;
+  --secondary-foreground: #4b0d1f;
+  --muted: #e6c97a;
+  --muted-foreground: #6a1a2b;
+  --accent: #d4af37;
+  --accent-foreground: #4b0d1f;
+  --destructive: #dc2626;
+  --destructive-foreground: #fca5a5;
+  --border: #f1d6b8;
+  --input: #ffffff;
+  --ring: #d4af37;
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.145 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.145 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.985 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: oklch(0.269 0 0);
+  --input: oklch(0.269 0 0);
+  --ring: oklch(0.439 0 0);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.269 0 0);
+  --sidebar-ring: oklch(0.439 0 0);
+}
+
+@theme inline {
+  --font-sans: var(--font-playfair);
+  --font-mono: "Geist Mono", "Geist Mono Fallback";
+  --font-title: var(--font-cinzel);
+  --font-body: var(--font-playfair);
+  --font-arabic: var(--font-amiri);
+
+  --color-wedding-maroon: var(--wedding-maroon);
+  --color-wedding-dark-wine: var(--wedding-dark-wine);
+  --color-wedding-gold: var(--wedding-gold);
+  --color-wedding-soft-gold: var(--wedding-soft-gold);
+  --color-wedding-cream: var(--wedding-cream);
+  --color-wedding-champagne: var(--wedding-champagne);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+/* Apply Niconne only to certain text */
+.niconne-regular {
+  font-family: "Niconne", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.niconne-shimmer {
+  font-family: "Niconne", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: clamp(3rem, 7vw, 5rem);
+  color: #f8f0e3;
+  text-shadow:
+    0 0 8px rgba(248, 240, 227, 0.8),
+    0 0 20px rgba(255, 182, 193, 0.6),
+    0 0 30px rgba(255, 182, 193, 0.4);
+  animation: nameGlow 4s ease-in-out infinite;
+}
+
+.modern-names {
+  font-family:
+    "Montserrat",
+    "Poppins",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: clamp(3rem, 7vw, 5rem);
+  color: #f8f0e3;
+
+  /* Neon pastel glow */
+  text-shadow:
+    0 0 8px rgba(248, 240, 227, 0.8),
+    0 0 20px rgba(255, 182, 193, 0.6),
+    0 0 30px rgba(255, 182, 193, 0.4);
+
+  transition:
+    transform 0.3s ease,
+    letter-spacing 0.3s ease;
+}
+
+.modern-names:hover {
+  letter-spacing: 0.2em;
+  transform: scale(1.05);
+}
+
+@keyframes shine {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+/* Gold Shimmer Effect */
+.shimmer-text {
+  background: linear-gradient(
+    90deg,
+    #c9a227 0%,
+    #fff4b0 30%,
+    #d4af37 50%,
+    #fff4b0 70%,
+    #c9a227 100%
+  );
+  background-size: 200% auto;
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  animation: shimmer 4s linear infinite;
+}
+
+@keyframes shimmer {
+  to {
+    background-position: 200% center;
+  }
+}
+
+@keyframes nameGlow {
+  0% {
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+  }
+  50% {
+    text-shadow: 0 0 25px rgba(255, 255, 255, 0.6);
+  }
+  100% {
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+  }
+}
+
+.animate-name-glow {
+  animation: nameGlow 4s ease-in-out infinite;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  /* Accessibility improvements */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  .font-greatvibes {
+    font-family: var(--font-greatvibes);
+  }
+
+  .font-amiri {
+    font-family: var(--font-amiri);
+  }
+
+  .shimmer-effect {
+    background: linear-gradient(
+      120deg,
+      transparent 20%,
+      rgba(255, 255, 255, 0.5) 50%,
+      transparent 80%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 3s infinite;
+  }
+
+  @keyframes shimmer {
+    0% {
+      background-position: -200% 0;
+    }
+    100% {
+      background-position: 200% 0;
+    }
+  }
+
+  /* Rose petals */
+  .petal {
+    position: absolute;
+    top: -60px;
+    width: 16px;
+    height: 16px;
+    background: radial-gradient(circle, #ff4d4d, #8b0000);
+    border-radius: 50% 50% 50% 0;
+    opacity: 0.85;
+    animation: fall linear infinite;
+  }
+
+  @keyframes fall {
+    0% {
+      transform: translateY(-60px) rotate(0deg);
+    }
+
+    100% {
+      transform: translateY(120vh) rotate(360deg);
+    }
+  }
+
+  /* Lantern flicker */
+  .lantern-glow {
+    animation: flicker 3s ease-in-out infinite alternate;
+  }
+
+  @keyframes flicker {
+    0% {
+      filter: brightness(1);
+    }
+
+    50% {
+      filter: brightness(1.1) saturate(1.1);
+    }
+
+    100% {
+      filter: brightness(1);
+    }
+  }
+
+  /* Cinematic zoom */
+  .zoom-bg {
+    animation: zoom 35s ease-in-out infinite alternate;
+  }
+
+  /* Gold halo glow behind names */
+  @keyframes haloGlow {
+    0% {
+      opacity: 0.08;
+      transform: scale(1);
+    }
+
+    50% {
+      opacity: 0.16;
+      transform: scale(1.08);
+    }
+
+    100% {
+      opacity: 0.08;
+      transform: scale(1);
+    }
+  }
+
+  .animate-halo {
+    animation: haloGlow 6s ease-in-out infinite;
+  }
+
+  @keyframes zoom {
+    0% {
+      transform: scale(1);
+    }
+
+    100% {
+      transform: scale(1.08);
+    }
+  }
+
+  /* Focus styles for keyboard navigation */
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--wedding-gold);
+    outline-offset: 2px;
+  }
+}
