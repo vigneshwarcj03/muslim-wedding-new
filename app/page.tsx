@@ -9,7 +9,7 @@ import { QuranVerse } from "@/components/wedding/QuranVerse";
 import { OurStory } from "@/components/wedding/OurStory";
 import { Countdown } from "@/components/wedding/Countdown";
 import { EventsTimeline } from "@/components/wedding/EventsTimeline";
-import { Gallery } from "@/components/wedding/Gallery";
+import { WeddingGallery } from "@/components/wedding/Gallery";
 import { VenueMap } from "@/components/wedding/VenueMap";
 import { FoodMenuMarquee } from "@/components/wedding/FoodMenuMarquee";
 import { RSVPForm } from "@/components/wedding/RSVPForm";
@@ -72,7 +72,7 @@ export default function Home() {
               <OurStory />
               <Countdown />
               <EventsTimeline />
-              <Gallery />
+              <WeddingGallery />
               <VenueMap />
               <FoodMenuMarquee />
               <RSVPForm />

@@ -14,12 +14,12 @@ export function Hero() {
   const { t } = useTranslation();
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center px-4 sm:px-6 md:px-8 py-16 sm:py-20 md:py-24 overflow-hidden overflow-x-hidden">
+    <section className="relative min-h-screen flex items-center justify-center px-4 sm:px-6 md:px-8 pt-24 sm:pt-28 md:pt-32 pb-10 sm:pb-12 md:pb-14 overflow-hidden overflow-x-hidden">
       {/* ---------------- HANGING LANTERNS ---------------- */}
       <motion.img
         src="/images/lamp1.png"
         alt="Lantern"
-        className="absolute top-0 left-[10%] w-[18vw] min-w-[60px] sm:w-[14vw] md:w-[10vw] lg:w-[8vw] z-10 pointer-events-none"
+        className="absolute top-0 left-[0.5%] w-[32vw] min-w-[100px] sm:w-[14vw] md:w-[10vw] lg:w-[8vw] z-10 pointer-events-none"
         style={{ transformOrigin: "top center" }}
         variants={lanternSwing}
         animate="animate"
@@ -28,13 +28,13 @@ export function Hero() {
       <img
         src="/images/center_lamp.png"
         alt="Lantern"
-        className="absolute top-0 left-1/2 -translate-x-1/2 w-[14vw] min-w-[50px] sm:w-[10vw] md:w-[7vw] lg:w-[5vw] z-10 pointer-events-none"
+        className="absolute top-6 sm:top-8 md:top-10 left-1/2 -translate-x-1/2 w-[14vw] min-w-[50px] sm:w-[10vw] md:w-[7vw] lg:w-[5vw] z-10 pointer-events-none"
       />
 
       <motion.img
         src="/images/lamp1.png"
         alt="Lantern"
-        className="absolute top-0 right-[15%] w-[18vw] min-w-[60px] sm:w-[14vw] md:w-[10vw] lg:w-[8vw] z-10 pointer-events-none"
+        className="absolute top-0 right-[10%] w-[32vw] min-w-[100px] sm:w-[14vw] md:w-[10vw] lg:w-[8vw] z-10 pointer-events-none"
         style={{ transformOrigin: "top center" }}
         variants={lanternSwing}
         animate="animate"
@@ -52,9 +52,10 @@ export function Hero() {
         {/* Save the date */}
         <motion.p
           variants={itemVariants}
-          className="mt-16 sm:mt-20 md:mt-24 tracking-[0.3em] text-[10px] sm:text-xs md:text-sm uppercase text-wedding-soft-gold"
+          className="mt-10 sm:mt-12 md:mt-14 tracking-[0.3em] text-[10px] sm:text-xs md:text-sm uppercase text-wedding-soft-gold"
         >
-          Save The Date : 15th June 2026
+          Save The Date : 15<sup className="text-[8px] sm:text-[10px]">th</sup>{" "}
+          June 2026
         </motion.p>
 
         {/* Decorative line */}
@@ -78,7 +79,7 @@ export function Hero() {
             initial={{ scale: 0 }}
             animate={{ scale: 1 }}
             transition={{ delay: 0.3, type: "spring", stiffness: 120 }}
-            className="w-30 sm:w-30 md:w-36 lg:w-64 my-2 sm:my-0"
+            className="w-56 sm:w-40 md:w-44 lg:w-64 my-2 sm:my-0"
           />
 
           <motion.h1

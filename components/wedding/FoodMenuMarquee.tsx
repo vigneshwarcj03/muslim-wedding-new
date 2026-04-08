@@ -3,28 +3,7 @@
 import { useState, useRef } from "react";
 import { motion } from "framer-motion";
 
-const foodItems = [
-  { id: 1, label: "Biryani", src: "/images/food1.jfif" },
-  { id: 2, label: "Raita", src: "/images/food2.jfif" },
-  { id: 3, label: "Kathirika gravy", src: "/images/food3.jfif" },
-  { id: 4, label: "Gulabjam", src: "/images/food4.jfif" },
-  { id: 5, label: "Breadhalwa", src: "/images/food5.jfif" },
-  { id: 6, label: "Pulao", src: "/images/food6.jfif" },
-  { id: 7, label: "Curries", src: "/images/food7.jfif" },
-  { id: 8, label: "Rasamalai", src: "/images/food8.jfif" },
-  { id: 9, label: "Rosemilk", src: "/images/food9.jfif" },
-  { id: 10, label: "BadamMilk", src: "/images/food10.jfif" },
-  { id: 11, label: "Pani Poori", src: "/images/food11.jfif" },
-  { id: 12, label: "Popcorn", src: "/images/food12.jfif" },
-  { id: 13, label: "Coffee", src: "/images/food13.jfif" },
-];
-
-const duplicated = [...foodItems, ...foodItems];
-
 export function FoodMenuMarquee() {
-  const [isPaused, setIsPaused] = useState(false);
-  const scrollRef = useRef<HTMLDivElement>(null);
-
   return (
     <section className="relative min-h-[80vh] flex flex-col items-center justify-center px-4 py-24 overflow-hidden bg-transparent w-full">
       <div className="relative w-full z-10">
@@ -45,35 +24,13 @@ export function FoodMenuMarquee() {
           </p>
         </div>
 
-        {/* Carousel */}
-        <div
-          className="relative overflow-hidden w-screen"
-          onMouseEnter={() => setIsPaused(true)}
-          onMouseLeave={() => setIsPaused(false)}
-        >
-          <motion.div
-            className="flex gap-8"
-            ref={scrollRef}
-            style={{
-              animation: "scrollMarquee 40s linear infinite",
-              animationPlayState: isPaused ? "paused" : "running",
-              width: "max-content",
-            }}
-          >
-            {duplicated.map((item, index) => (
-              <div
-                key={`${item.id}-${index}`}
-                className="relative flex-shrink-0 w-60 rounded-lg overflow-hidden"
-              >
-                <img
-                  src={item.src}
-                  alt={item.label}
-                  className="h-52 w-full object-cover"
-                  loading="lazy"
-                />
-              </div>
-            ))}
-          </motion.div>
+        {/* Center Food Image */}
+        <div className="flex justify-center items-center w-full">
+          <img
+            src="/images/Food.png"
+            alt="Wedding Feast"
+            className="w-full max-w-5xl object-contain"
+          />
         </div>
 
         {/* Bottom text */}
